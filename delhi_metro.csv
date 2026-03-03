@@ -1,0 +1,10 @@
+Source,Destination,Distance,Color
+Noida Sector 18,Botanical Garden,2,Blue
+Botanical Garden,Yamuna Bank,10,Blue
+Yamuna Bank,Rajiv Chowk,6,Blue
+Rajiv Chowk,Karol Bagh,4,Blue
+Botanical Garden,Kalkaji Mandir,9,Magenta
+Kalkaji Mandir,Hauz Khas,4,Magenta
+Hauz Khas,Rajiv Chowk,10,Yellow
+Rajiv Chowk,New Delhi,2,Yellow
+New Delhi,Kashmere Gate,5,Yellow
